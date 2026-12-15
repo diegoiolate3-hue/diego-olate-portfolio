@@ -23,6 +23,7 @@
 
   --color-outline: #777777;
   --color-outline-variant: #cccccc;
+  --color-accent-text: #856B1A;
 
   --font-sans: "Manrope", sans-serif;
   --font-headline: "Epilogue", sans-serif;
@@ -30,16 +31,25 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
   font-family: var(--font-sans);
   background-color: var(--color-surface);
   color: var(--color-on-surface);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-headline);
+}
+
+:focus-visible {
+  outline: 2px solid #000000;
+  outline-offset: 2px;
 }
 
 .material-symbols-outlined {
@@ -47,9 +57,10 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .glass-card {
-  background: rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.78);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.55);
 }
 
 /* Safe area for mobile bottom nav */

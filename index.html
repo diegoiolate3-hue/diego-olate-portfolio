@@ -1,30 +1,38 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
-    <script>
-      (function() {
-        try {
-          var originalFetch = window.fetch;
-          var currentFetch = originalFetch;
-          Object.defineProperty(window, 'fetch', {
-            get: function() {
-              return currentFetch;
-            },
-            set: function(value) {
-              currentFetch = value;
-            },
-            configurable: true,
-            enumerable: true
-          });
-        } catch (e) {
-          console.warn('Failed to define writable fetch property:', e);
-        }
-      })();
-    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Diego Olate - Portfolio</title>
+    <title>Diego Olate — Estratega Digital, Retail &amp; E-commerce | Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio de Diego Olate, estratega digital con experiencia en retail y e-commerce en Málaga. Gestión de redes sociales, producción audiovisual y desarrollo Shopify."
+    />
+    <meta name="author" content="Diego Olate" />
+    <meta name="theme-color" content="#000000" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:title" content="Diego Olate — Estratega Digital, Retail &amp; E-commerce | Portfolio" />
+    <meta
+      property="og:description"
+      content="Portfolio de Diego Olate, estratega digital con experiencia en retail y e-commerce en Málaga. Gestión de redes sociales, producción audiovisual y desarrollo Shopify."
+    />
+    <meta property="og:image" content="/profile.png" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Diego Olate — Estratega Digital, Retail &amp; E-commerce | Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Portfolio de Diego Olate, estratega digital con experiencia en retail y e-commerce en Málaga. Gestión de redes sociales, producción audiovisual y desarrollo Shopify."
+    />
+    <meta name="twitter:image" content="/profile.png" />
+
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;800;900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"/>
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
   </head>
