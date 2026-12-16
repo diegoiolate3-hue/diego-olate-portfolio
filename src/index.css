@@ -13,7 +13,7 @@
 
   --color-surface: #f8f9fa;
   --color-on-surface: #111111;
-  --color-on-surface-variant: #555555;
+  --color-on-surface-variant: #4a4a4a;
 
   --color-surface-container-lowest: #ffffff;
   --color-surface-container-low: #f3f4f5;
@@ -21,9 +21,9 @@
   --color-surface-container-high: #e7e8e9;
   --color-surface-container-highest: #e1e3e4;
 
-  --color-outline: #777777;
+  --color-outline: #666666;
   --color-outline-variant: #cccccc;
-  --color-accent-text: #856B1A;
+  --color-accent-text: #7A5F00;
 
   --font-sans: "Manrope", sans-serif;
   --font-headline: "Epilogue", sans-serif;
@@ -57,45 +57,8 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .glass-card {
-  background: rgba(255, 255, 255, 0.78);
+  background: rgba(255, 255, 255, 0.85);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.55);
-}
-
-/* Safe area for mobile bottom nav */
-.pb-safe {
-  padding-bottom: env(safe-area-inset-bottom);
-}
-
-@page {
-  size: A4 portrait;
-  margin: 0;
-}
-
-@media print {
-  body {
-    background-color: #ffffff !important;
-    color: #000000 !important;
-    -webkit-print-color-adjust: exact !important;
-    print-color-adjust: exact !important;
-  }
-
-  .portfolio-page {
-    width: 210mm !important;
-    height: 297mm !important;
-    max-height: 297mm !important;
-    min-height: 297mm !important;
-    page-break-after: always !important;
-    break-after: page !important;
-    page-break-inside: avoid !important;
-    break-inside: avoid !important;
-    box-shadow: none !important;
-    border: none !important;
-    margin: 0 !important;
-    padding: 12mm 14mm !important;
-    transform: none !important;
-    overflow: hidden !important;
-    box-sizing: border-box !important;
-  }
+  border: 1px solid rgba(255, 255, 255, 0.65);
 }
